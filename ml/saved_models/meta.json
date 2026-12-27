@@ -1,0 +1,35 @@
+{
+  "model_type": "rf",
+  "calibrated": true,
+  "version": "1.0.0",
+  "trained_at": "2026-10-18T07:20:43.053150+00:00",
+  "accuracy": 0.99537,
+  "cv_mean": 0.991125,
+  "cv_std": 0.004336,
+  "n_samples": 3240,
+  "feature_order": [
+    "typing_wpm",
+    "chars_per_min",
+    "avg_hold_ms",
+    "avg_flight_ms",
+    "error_rate",
+    "pause_count",
+    "avg_pause_ms",
+    "typing_variance",
+    "avg_cursor_speed",
+    "movement_distance",
+    "click_rate",
+    "double_click_rate",
+    "scroll_rate",
+    "idle_time_pct",
+    "avg_hover_ms",
+    "avg_acceleration",
+    "movement_smoothness"
+  ],
+  "labels": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "data_path": "ml/datasets/train.csv"
+}
